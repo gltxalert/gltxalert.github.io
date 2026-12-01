@@ -28,7 +28,7 @@ When a governmental body delegates public policy deliberations—such as structu
 * **Campaign Finance & Public Resource Questions:** Using a sitting County employee to coordinate an alleged "campaign event" four months into a Commissioner's new term—where public security contracts were the core topic—raises direct questions regarding prohibited use of public resources and accurate campaign expenditure reporting.
 
 ### Escalating to State & County Oversight
-Because water district consultants and local officials refuse to release the underlying records voluntarily, the Grand Lakes Community Portal has initiated formal oversight actions. To prevent [Skinner](https://www.sphllp.com/_chris_skinner) - [Morales](https://www.fortbendcountytx.gov/government/departments/commissioners-court/commissioner-precinct-1) from coordinating efforts to undermine investigations, we will not discuss this matter further. But we will provide future updates.
+Because water district consultants and local officials refuse to release the underlying records voluntarily, Grand Lakes Alert has initiated formal oversight actions. To prevent [Skinner](https://www.sphllp.com/_chris_skinner) - [Morales](https://www.fortbendcountytx.gov/government/departments/commissioners-court/commissioner-precinct-1) from coordinating efforts to undermine investigations, we will not discuss this matter further. But we will provide future updates.
 
 📌 *Taxpayers funding $1.1M+ every year for supplemental policing of a 2.17-square-mile community have a statutory right to see how those contracts are negotiated, who sits on the committees shaping them, and what happens behind closed doors.*
 

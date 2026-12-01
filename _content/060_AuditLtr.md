@@ -32,14 +32,14 @@ Because MUDs 1, 2, and 4 share common legal counsel ([Schwartz, Page & Harding](
 - Issue formal Section 8.01 compliance determinations and cure schedules where unauthorized expenditures or bad-faith depletion are found.
 - Protect the City’s future infrastructure interest ahead of the March 2035 conversion date (or earlier annexation under Texas Local Government Code § [43.0751(h)](https://statutes.capitol.texas.gov/?tab=1&code=LG&chapter=LG.43&artSec=43.0751)) by opposing any SPA extension or unnecessary bond issuance.
 
-Supporting audit tables, SPA citations, and public records are documented on the Grand Lakes Community Portal (*see* the article "[The $27.3M Home Depot Windfall](./047_HD)"). We welcome the opportunity to provide the complete evidentiary file to the City Controller’s audit team.
+Supporting audit tables, SPA citations, and public records are documented on the Grand Lakes Alert Portal (*see* the article "[The $27.3M Home Depot Windfall](./047_HD)"). We welcome the opportunity to provide the complete evidentiary file to the City Controller’s audit team.
 
 Respectfully,  
-Grand Lakes Community Portal  
+Grand Lakes Alert Portal  
 (A Community Asking Who Is Accountable for Its Water Districts)  
 Katy, Fort Bend County, Texas
   
 
-*Your staff can read our full analysis and supporting documentation at the Grand Lakes Community Portal:  
+*Your staff can read our full analysis and supporting documentation at the Grand Lakes Alert Portal:  
 [gltxalert.github.io](https://gltxalert.github.io/) • [x.com/GLKatyCommunity](https://x.com/GLKatyCommunity) • [facebook.com/gltxalert](https://www.facebook.com/gltxalert/).*
 </div>

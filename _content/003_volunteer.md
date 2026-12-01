@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Join the Team: Volunteer with the Portal"
-preview: "Help keep our 2,739 households informed. Sign up to volunteer with the Grand Lakes Community Portal."
+title: "Join the Team: Volunteer with Grand Lakes Alert"
+preview: "Help keep our 2,739 households informed. Sign up to volunteer with Grand Lakes Alert, a new Grand Lakes Community and Water Districts Portal."
 prvimg: "/assets/imgs/volntr.png"
 categories: [Guides]
 tags: [community, outreach, engagement, editor, social, media]
@@ -9,7 +9,7 @@ date: 2026-10-18
 ---
 
 ### 🤝 Neighbors Helping Neighbors
-The Grand Lakes Community Portal is an independent oversight project run entirely by local volunteers. To maintain transparency, push timely alerts, and deliver accurate data to our **2,739 households**, we need a dedicated team behind the scenes. 
+Grand Lakes Alert is an independent oversight project run entirely by local volunteers. To maintain transparency, push timely alerts, and deliver accurate data to our **2,739 households**, we need a dedicated team behind the scenes. 
 
 Whether you can spare 1 hour a week or want to help lead a project, there is a place for you here. Passionate local volunteers are welcome to help keep the portal thriving—maintain site; maintain updates; contribute articles; review and edit articles; contact and interview board members; contact and interview consultants; investigate projects, finances, spending, fees; conduct analysis; write Linux scripts; write code and develop data visualization (python, R, C, html, js, markdown); design graphics (adobe, TikZ, mermaid, gnuplot, other); and more. Whether you have tech skills, a knack for writing, or just want to help keep your neighbors informed, your contributions will make a difference! Take a look around, explore the site, and see if you can volunteer and contribute...
 

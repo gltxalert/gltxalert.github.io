@@ -47,4 +47,4 @@ This case raises fundamental questions that every taxpayer in Grand Lakes should
 
 📌 Accountability cannot remain optional when tens of millions of public dollars are at stake. Residents deserve transparent contracting, rigorous engineering oversight, and directors who put public duty ahead of entrenched consultants.
 
-*Read more governance investigations and public records analyses at our [Grand Lakes Community Portal](https://gltxalert.github.io/).*
+*Read more governance investigations and public records analyses at [Grand Lakes Alert](https://gltxalert.github.io/).*

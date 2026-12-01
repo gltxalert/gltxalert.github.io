@@ -59,6 +59,6 @@ Texans deserve water districts that answer to the voters and taxpayers who fund 
 On behalf of Grand Lakes:  
 A Community Asking Who Is Accountable for Its Water Districts.  
 
-*Your office can read our full analysis and supporting documentation at the Grand Lakes Community Portal:  
+*Your office can read our full analysis and supporting documentation at the Grand Lakes Alert Portal:  
 [gltxalert.github.io](https://gltxalert.github.io/) • [x.com/GLKatyCommunity](https://x.com/GLKatyCommunity) • [facebook.com/gltxalert](https://www.facebook.com/gltxalert/).*
 </div>
