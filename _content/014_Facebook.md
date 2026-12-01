@@ -16,7 +16,7 @@ date: 2026-10-18
 *  Coming soon: An 18-part series "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts."
 
 ### 💬 Connect With Us on Facebook | Follow Us on X<br><br>
-*  **Facebook Page / Community Hub:** [/GLKatyCommunity](https://www.facebook.com/GLKatyCommunity/)
+*  **Facebook Page / Community Hub:** [/gltxalert](https://www.facebook.com/gltxalert/)
 *  **X Profile:** [@GLKatyCommunity](https://x.com/GLKatyCommunity)
-*  **GitHub Portal:** [glwater.github.io](https://glwater.github.io/)
-*  **Community Inbox:** <mailto:gl.community@outlook.com>
+*  **GitHub Portal:** [glwater.github.io](https://gltxalert.github.io/)
+*  **Community Inbox:** <mailto:gltx.alert@outlook.com>

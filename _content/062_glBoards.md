@@ -15,7 +15,7 @@ We cannot—and will not—respond to tens of millions of dollars in documented 
 ### 1. Seasoned Professionals Cannot Feign Confusion
 When water-district expenditures go off the rails, the standard defense offered by board members is *"We relied on our attorney,"* *"Our bookkeeper prepared the numbers,"* or *"We didn't realize."* 
 
-In Grand Lakes, that excuse collapses on contact with reality. The individuals sitting on our four water-district boards (listed in our [Board Directory](https://glwater.github.io/guides/009_GLWD-boards.html)) are not novices or uninitiated volunteers—they are accomplished professionals whose daily careers require mastery of contracts, compliance, budgets, and risk management:
+In Grand Lakes, that excuse collapses on contact with reality. The individuals sitting on our four water-district boards (listed in our [Board Directory](/guides/009_GLWD-boards.html)) are not novices or uninitiated volunteers—they are accomplished professionals whose daily careers require mastery of contracts, compliance, budgets, and risk management:
 
 * **Legal Practitioners:** Such as **John Schneller IV** (MUD 4), a practicing attorney and law firm owner in Houston.
 * **Financial professionals:** Such as **William Donald Butler** (MUD 2), a relationship banker at [Central Bank](https://www.cbhou.com/) in Houston.
@@ -31,7 +31,7 @@ Even setting aside their professional credentials, tenure eliminates any claim o
 * Directors such as **Glenn Gesoff**, **John Scot Vann**, and **Gregory Jay Henry** have sat on Grand Lakes water-district boards for **over 12 years**.
 * Former MUD 2 director **Michael Christopher McClusky** held a board seat for **24 years** (from 2002 until voters removed him in May 2026).
 
-How does a director serve for 12 to 24 years without learning the fundamental statutory, ethical, and fiduciary duties of a Texas water-district officer? As detailed in our guide on [The Legal, Ethical, Moral, and Civic Duties of Water-District Boards](https://glwater.github.io/guides/003_Duties-Boards.html), hiring outside lawyers, bookkeepers, or operators **never** authorizes a board to surrender its independent governmental judgment.
+How does a director serve for 12 to 24 years without learning the fundamental statutory, ethical, and fiduciary duties of a Texas water-district officer? As detailed in our guide on [The Legal, Ethical, Moral, and Civic Duties of Water-District Boards](/guides/003_Duties-Boards.html), hiring outside lawyers, bookkeepers, or operators **never** authorizes a board to surrender its independent governmental judgment.
 
 ### 3. The "Reasonable Citizen" Standard and the Trap of Blind Reliance
 Directors who blindly sign whatever is placed in front of them by conflicted consultants are walking into a legal and ethical trap. 

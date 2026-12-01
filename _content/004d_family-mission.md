@@ -35,7 +35,7 @@ With the help of a parent, open up a web browser and visit your local district w
 - [ ] **Track the Income:** Where does the district get its money? (Hint: Look for "Tax Rate" or "Service Fees").  
 - [ ] **The "Follow the Money" Challenge:** Find at least one fee paid to a private consultant firm (like an attorney, bookkeeper, auditor, engineer, or tax collector).  
 - [ ]  Locate the official "Open Records" or "Public Information Act" contact details on the district website.  
-- [ ]  Visit **glwater.github.io** with a parent and read the latest update.
+- [ ]  Visit **gltxalert.github.io** with a parent and read the latest update.
 
 ### 🟥 Mission 3: The Deep Dive ~ Take It to School & Community
 Civics is teamwork! Share what you've learned with friends and teachers.

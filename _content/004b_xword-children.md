@@ -10,7 +10,7 @@ date: 2026-10-18
 ---
 
 ### Solved Together: The Grand Lakes Civics & Accountability Challenge!
-Looking for a fun, meaningful weekend activity with your kids? We have just released the **MUD / WCID Open Government & Accountability Puzzle** online at [glwater.github.io](https://glwater.github.io)! This crossword isn't just a game—it's an interactive treasure map to understanding how our local **Grand Lakes** community operates behind the scenes.
+Looking for a fun, meaningful weekend activity with your kids? We have just released the **MUD / WCID Open Government & Accountability Puzzle** online at [gltxalert.github.io](https://gltxalert.github.io)! This crossword isn't just a game—it's an interactive treasure map to understanding how our local **Grand Lakes** community operates behind the scenes.
 
 ### 🌟 Why Bring This to the Kitchen Table?
 Local utility districts (MUDs and WCIDs) run the essential infrastructure right in our backyards, yet their operations often fly under the radar. Sitting down with your children to solve this puzzle is the perfect way to build critical thinking and community awareness.
@@ -23,7 +23,7 @@ Local utility districts (MUDs and WCIDs) run the essential infrastructure right 
 ### 🏠 For Older Kids, Teens & Parents: Crack the Civic Code
 Ready to put big principles into action? We have turned our neighborhood governance topics into a hands-on activity for the whole family! This crossword puzzle breaks down the heavy concepts of transparency, tax rates, and local board elections into a shared learning experience. It is a great way to talk to your older children about how local systems function. Discussing concepts like *Fiduciary Duty* or *Overreach* helps prepare them to be informed, active citizens. You can even share this with local school social studies classes or civics clubs to kickstart a conversation about grassroots accountability.
 
-* **Print & Play:** Download the crossword puzzle directly from [glwater.github.io](https://glwater.github.io).
+* **Print & Play:** Download the crossword puzzle directly from [gltxalert.github.io](https://gltxalert.github.io).
 * **Team Up:** Work through the Word Bank checklist together (*Oversight*, *Integrity*, *Compliance*). Let your children lead the search for definitions!
 * **Connect the Dots:** Talk about how these values protect our neighborhood's financial and structural future.
 
