@@ -5,14 +5,28 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
-  {% comment %} Loop through the standard pages and the collections {% endcomment %}
-  {% assign docs = site.pages | where_exp: "item", "item.html? and item.sitemap != false" | concat: site.content | concat: site.guides %}
+  <url>
+    <loc>{{ site.url }}/</loc>
+  </url>
 
-  {% for item in docs %}
-    <url>
-      <loc>{{ site.url }}{{ item.url | remove: 'index.html' }}</loc>
-    </url>
+  {% comment %} Include other standard HTML pages (excluding pagination/assets) {% endcomment %}
+  {% for page in site.pages %}
+    {% if page.url != '/' and page.url != '/index.html' and page.sitemap != false and page.url contains '.html' %}
+      {% unless page.url contains '/page' %}
+        <url>
+          <loc>{{ site.url }}{{ page.url | remove: 'index.html' }}</loc>
+        </url>
+      {% endunless %}
+    {% endif %}
   {% endfor %}
 
+  {% comment %} Include all content and guides collections {% endcomment %}
+  {% assign docs = site.content | concat: site.guides %}
+  {% for item in docs %}
+    {% if item.sitemap != false %}
+      <url>
+        <loc>{{ site.url }}{{ item.url | remove: 'index.html' }}</loc>
+      </url>
+    {% endif %}
+  {% endfor %}
 </urlset>
