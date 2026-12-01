@@ -1,7 +1,7 @@
-title: "Grand Lakes Community Portal"
+title: "Grand Lakes Alert"
 tagline: Katy TX Water Districts (MUDs + WCID)
 description: "Grand Lakes water districts (MUDs + WCID) resource hub covering boards, consultants, governance, compliance, infrastructure, finances, budgets, taxes, spending."
-url: "https://glwater.github.io"
+url: "https://gltxalert.github.io"
 baseurl: "" # Leave empty if hosting at the root domain glwater.github.io
 image: "/assets/imgs/GLsite.jpg" 
 
@@ -17,12 +17,14 @@ twitter:
   title: "Grand Lakes Community Portal"
   description: "Grand Lakes water districts (MUDs + WCID). We inform taxpayers on governance, compliance, transparency, budgets, audits, spending, taxes, and public records."
 
-# Social/Community sharing image fallback
+# Social sharing image fallback
 social:
-  name: "Grand Lakes Community Portal"
+  name: "Grand Lakes Alert"
   links:
-    - https://www.facebook.com/GLKatyCommunity
+    - https://www.facebook.com/gltxalert/
     - https://x.com/GLKatyCommunity
+    - https://www.threads.com/@gltxalert
+    - https://www.instagram.com/gltxalert/
 
 timezone: America/Chicago
 date_format: "%A, %B %d, %Y"
