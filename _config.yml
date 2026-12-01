@@ -2,7 +2,7 @@ title: "Grand Lakes Alert"
 tagline: Katy TX Water Districts (MUDs + WCID)
 description: "Grand Lakes water districts (MUDs + WCID) resource hub covering boards, consultants, governance, compliance, infrastructure, finances, budgets, taxes, spending."
 url: "https://gltxalert.github.io"
-baseurl: "" # Leave empty if hosting at the root domain glwater.github.io
+baseurl: "" # Leave empty if hosting at the root domain gltxalert.github.io
 image: "/assets/imgs/GLsite.jpg" 
 
 # Analytics Tracking Configuration
