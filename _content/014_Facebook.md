@@ -18,5 +18,5 @@ date: 2026-10-18
 ### 💬 Connect With Us on Facebook | Follow Us on X<br><br>
 *  **Facebook Page / Community Hub:** [/gltxalert](https://www.facebook.com/gltxalert/)
 *  **X Profile:** [@GLKatyCommunity](https://x.com/GLKatyCommunity)
-*  **GitHub Portal:** [glwater.github.io](https://gltxalert.github.io/)
+*  **GitHub Portal:** [gltxalert.github.io](https://gltxalert.github.io/)
 *  **Community Inbox:** <mailto:gltx.alert@outlook.com>
