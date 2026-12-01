@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://glwater.github.io/sitemap.xml
+Sitemap: https://gltxalert.github.io/sitemap.xml
