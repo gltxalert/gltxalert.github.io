@@ -19,4 +19,4 @@ date: 2026-10-18
 *  **Facebook Page / Community Hub:** [/gltxalert](https://www.facebook.com/gltxalert/)
 *  **X Profile:** [@GLKatyCommunity](https://x.com/GLKatyCommunity)
 *  **GitHub Portal:** [gltxalert.github.io](https://gltxalert.github.io/)
-*  **Community Inbox:** <mailto:gltx.alert@outlook.com>
+*  **Community Inbox:** <mailto:gltx.alert@gmail.com>
