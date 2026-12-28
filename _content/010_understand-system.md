@@ -27,7 +27,7 @@ Because MUD boards are often composed of a small handful of elected residents wh
 - **The "Rubber Stamp" Problem:** Consultants know that if they maintain a comfortable relationship with a board, their contracts will be renewed indefinitely. Because state oversight only checks if the paperwork is filed—not whether a project could have been done for half the price—the resident taxpayers pick up the tab through higher property tax rates and water bills.
 
 ### 💡 Parent-Led Discussion Prompts for the Kitchen Table
-When discussing the [word cloud](/assets/imgs/GLflyero.png) on the fridge with your children, use these prompts to connect the terms to real-world Texas governance:
+When discussing the [word cloud](/assets/docs/GLflyero.webp) on the fridge with your children, use these prompts to connect the terms to real-world Texas governance:
 
 - **Topic: "Fiduciary Duty" vs. Private Gain**  
 ◦ Ask your child: "A fiduciary is legally required to act entirely in the best interest of someone else. If our local board members rely on a consultant who profits more when the district spends more money, is that a conflict of interest? How can a board protect the residents?"
