@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Paying Twice for Failure: Inside the $1M+ Grand Lakes Pool & Lazy River Lawsuit"
+title: "Paying Twice for Failure"
+subtitle: "Inside the $1M+ Grand Lakes Pool & Lazy River Lawsuit"
 preview: "The lawsuit 26-DCV-345440, Grand Lakes Community Association v. Grand Lakes Municipal Utility District No. 2, Petra Construction, Costello d/b/a 7Gen Planning, and Pape-Dawson, lays bare the exact culture of finger-pointing, lax oversight, and consultant insulation documented across our community portal."
 prvimg: "/assets/imgs/apple.jpg"
 tags: [MUD2, accountability, board, Schwartz Page & Harding, Pape-Dawson, HOA, rehabilitation]
