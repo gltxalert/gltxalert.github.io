@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "🔎 💰 Track Your Local Tax Dollars: Discarding water district funds through unlawful donations"
+title: "🔎 💰 Track Your Local Tax Dollars"
+subtitle: "Discarding water district funds through unlawful donations"
 preview: "By making the Grand Lakes water district boards approve monetary donations to schools and other entities, the Schwartz, Page & Harding attorneys hit our districts with enormous expenditures, drain their funds, and force them into bonds. With bonds, said attorneys guarantee continued control of our districts for 40 more years, with the residents ending up paying tens of millions in bond interest."
 prvimg: "/assets/imgs/cypressb3.jpg"
 tags: [Grand Lakes, MUD1, MUD2, MUD4, WCID, fiduciary, donations, Schwartz Page & Harding]
