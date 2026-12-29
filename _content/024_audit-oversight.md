@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 9: The audit and the duty of oversight"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 9: The audit and the duty of oversight"
 tags: [Grand Lakes, Katy, Texas, board, consultant, audit, MUD2, Forvis Mazars, independence, outsourcing]
 categories: [Governance, Oversight, Finances]
 preview: "A water district may outsource professional services, but that does not mean outsourcing the board's duties, responsibilities, and obligations. Professional expertise does not eliminate public responsibility. Indeed, the more complicated the district's finances become, the more important independent oversight becomes. A board should be asking many, serious questions. The questions are not hostile to consultants. They are the basic questions of responsible government."
