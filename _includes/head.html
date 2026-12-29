@@ -1,5 +1,5 @@
 <meta charset="UTF-8">
-<title>{{ page.title | default: site.title }}</title>
+<title>{{ page.title | default: site.title }}{% if page.subtitle %}: {{ page.subtitle }}{% endif %}</title>
 <meta name="description" content="{{ page.preview | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
 
 <link rel="preconnect" href="https://googleapis.com">
