@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 2: A public institution cannot become a private fiefdom"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 2: A public institution cannot become a private fiefdom"
 tags: [Grand Lakes, Katy, Texas, board, director, consultant, outsourcing]
 categories: [Governance, Oversight]
 preview: "The Grand Lakes water districts are governmental entities. They are not private corporations owned by their consultants. Our districts may hire private consultants to render different services, but the ultimate responsibility for the districts remains with their governing boards. Outsourcing cannot become a substitute for oversight."
