@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Hourly Rate Sheets, Marked-Up Newspaper Ads, and Texas Engineering Rules: How Pape-Dawson Bills Grand Lakes"
+title: "Hourly Rate Sheets, Marked-Up Newspaper Ads, and Texas Engineering Rules"
+subtitle: "How Pape-Dawson Bills Grand Lakes"
 preview: "Internal Pape-Dawson budget calculation sheets included in the 2026 Grand Lakes board packets pull back the curtain on how engineering fees routinely balloon from routine maintenance into tens of thousands of dollars in billings. This is done even when professional engineers are required to act as faithful agents and trustees for public employers, avoid misleading representations, and exercise due care when affixing their professional seal."
 prvimg: "/assets/imgs/grpvine1.jpg"
 tags: [MUD2, MUD1, MUD4, Pape-Dawson, TBPELS, billing]
