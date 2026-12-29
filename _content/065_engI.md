@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Arbitrary Cost Splits: How $384,821 in Lift Station Contracts and a $462K Waterline Bypassed Pro-Rata Rules"
+title: "Arbitrary Cost Splits"
+subtitle: "How $384,821 in Lift Station Contracts and a $462K Waterline Bypassed Pro-Rata Rules"
 preview: "Across Grand Lakes MUD No. 1, MUD No. 2, and MUD No. 4, shared water and wastewater facilities are governed by binding pro-rata ownership and capacity agreements. Yet board minutes from 2025 and 2026 reveal a troubling pattern: contract splits are routinely altered without engineering surveys, and MUD2’s general counsel—not the board and not the engineer—is dictating how taxpayers are billed."
 prvimg: "/assets/imgs/daisy7.jpg"
 tags: [MUD2, MUD1, MUD4, Schwartz Page & Harding, Pape-Dawson, cost split]
