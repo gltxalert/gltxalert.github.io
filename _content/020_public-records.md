@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 5: Public records are not private property"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 5: Public records are not private property"
 tags: [Grand Lakes, Katy, Texas, transparency, Public Information Act, political subdivision, open government, Schwartz Page & Harding, Attorney General]
 categories: [Governance, Compliance, Oversight]
 preview: "One of the most important principles governing local political subdivisions—water districts included—involves transparency. But Christopher Todd Skinner, the attorney administering the four Grand Lakes water districts since 2003, is adamant about disregarding the law. On May 11, 2026, the OAG rendered eight decisions ordering him to release information he withheld since June 2025. He did not learn. On October 22, 2026, the OAG rendered two decisions ordering him to complete Open Records Training and provide a completion certificate within six months."
