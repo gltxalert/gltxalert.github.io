@@ -10,18 +10,18 @@ date: 2026-12-28
 
 In November 2026, Grand Lakes [MUD No. 1](https://www.grandlakesmud1.com/), [MUD No. 2](https://www.grandlakesmud2.com/), and [MUD No. 4](https://www.grandlakesmud4.com/) moved forward with two quietly executed documents—an [Interlocal Agreement for Sharing Pre-Consolidation Costs](/assets/docs/20261116_ilagrmt.pdf) and a [Conflict of Interest Waiver Letter](/assets/docs/20261116_SPHcoi.pdf) drafted by attorney [Christopher Todd Skinner](https://www.sphllp.com/_chris_skinner.html) [Schwartz, Page & Harding](https://www.sphllp.com/). Together, these documents commit taxpayers to uncapped legal and consultant billing through at least December 31, 2027, while purporting to waive the law firm’s fiduciary obligation and duty of loyalty to any of the three water districts.
 
-### An Open-Ended, Uncapped Checkbook Through 2027
+### An Open-Ended, Uncapped Checkbook Through 2027<br><br>
 - **The Interlocal Agreement:** Signed by the Grand Lakes MUDs in November 2026, this Interlocal Agreement splits pre-consolidation feasibility and contract-drafting costs equally (1/3 each) among [MUD No. 1](https://www.grandlakesmud1.com/), [MUD No. 2](https://www.grandlakesmud2.com/), and [MUD No. 4](https://www.grandlakesmud4.com/).
 - **Zero Budget Cap:** The agreement contains no dollar limit on legal, engineering, bookkeeping, or other fees.
 - **Extended Duration:** Under Section 4, the agreement runs until the later of a Consolidation Agreement or December 31, 2027—giving consultants over a year of open-ended billing authority.
 
-### Waiving the Law Firm’s "Fiduciary Obligation or Duty of Loyalty"
+### Waiving the Law Firm’s "Fiduciary Obligation or Duty of Loyalty"<br><br>
 - **The Conflict of Interest Waiver:** On November 2, 16, and 18, 2026, [Schwartz, Page & Harding](https://www.sphllp.com/) attorney [Christopher Todd Skinner](https://www.sphllp.com/_chris_skinner.html) had Grand Lakes [MUD No. 1](https://www.grandlakesmud1.com/), [MUD No. 2](https://www.grandlakesmud2.com/), and [MUD No. 4](https://www.grandlakesmud4.com/) sign a two-page conflict waiver acknowledging that conflicts "may arise" among the three districts during consolidation negotiations.
 - **The Fine Print:** Page 1 states that signing the letter constitutes "a waiver of any conflict of interest, fiduciary obligation or duty of loyalty in connection with the Consolidation Matter."
 - **One-Way Silence:** The letter further stipulates that [Schwartz, Page & Harding](https://www.sphllp.com/) has "no responsibility or obligation to disclose" to and MUD any confidential information it learns while representing the other two MUDs.
 - **No Independent Counsel:** Instead of advising the Boards to consult an independent municipal attorney before signing away its fiduciary protections, the letter directs all questions back to Skinner himself.
 
-### Why This Hurts Grand Lakes Taxpayers
+### Why This Hurts Grand Lakes Taxpayers<br><br>
 - **Inherently Adverse Interests:** Consolidating three separate districts requires negotiating how to merge unequal cash reserves, differing debt loads, and disputed infrastructure splits. One law firm cannot negotiate all three sides of a merger with undivided loyalty.
 - **Already Surging Legal Bills:** Grand Lakes [MUD No. 2](https://www.grandlakesmud2.com/) alone has been billed over $330,000 in legal fees through October 2026. Creating an uncapped multi-year consolidation billing vehicle guarantees tens of thousands more in consultant fees.
 
