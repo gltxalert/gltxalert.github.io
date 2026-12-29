@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 1: A call for transparency, independent investigation, financial accountability, and justice"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 1: A call for transparency, independent investigation, financial accountability, and justice"
 tags: [Grand Lakes, Katy, Texas, board, director, consultant, transparency, tax, infrastructure]
 categories: [Governance, Oversight]
 preview: "Grand Lakes residents raise serious questions about the operation of the four water districts (MUD4, MUD1, MUD2, and WCID) and the conduct of the different consultants (attorney, operator, engineer, bookkeeper, auditor, financial advisor, tax collector, delinquent-tax attorney, trash contractor, website provider) serving our districts. We call for transparency, independent investigation, financial accountability, and justice."
