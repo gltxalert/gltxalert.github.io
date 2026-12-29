@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Schwartz, Page & Harding Staff Engage in the Most Serious Acts and Practices<br>
-        Signature forgery and tampering with governmental records"
+title: "Schwartz, Page & Harding Staff Engage in the Most Serious Acts and Practices"
+subtitle: "Signature forgery and tampering with governmental records"
 tags: [Grand Lakes, Katy, Texas, MUD2, board, Penal Code, signature, forgery, tampering, Schwartz Page & Harding]
 categories: [Governance, Compliance]
 preview: "Governmental documents with seemingly forged signatures should be independently investigated by appropriate authorities and, where necessary, qualified forensic document examiners. If the signatures are authentic, that should be established. If they are not authentic, that should also be established. If governmental records were altered, improperly executed, or submitted with false information, the responsible parties should be identified and held accountable. The community deserves an answer based on evidence—not competing assertions."
