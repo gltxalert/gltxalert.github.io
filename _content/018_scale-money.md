@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 3: The scale of the money is enormous"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 3: The scale of the money is enormous"
 tags: [Grand Lakes, Katy, Texas, expenditures, audit]
 categories: [Governance, Oversight, Finances]
 preview: "For fiscal year 2025, general-fund expenditures total $11.16 million for the four Grand Lakes water districts. This is not pocket change. Even modest inefficiencies, conflicts of interest, unnecessary projects, excessive professional fees, or failures of financial controls can become enormously expensive when repeated year after year. And once money is spent, it is often impossible to recover. That is why the community must ask questions before another generation of expenditures, contracts, rate increases, or debt becomes irreversible."
