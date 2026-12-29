@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "The $3.165M Bond Application Shell Game: Why Grand Lakes MUD No. 2 Is Being Billed 100% of Lift Station No. 1 and 33.7% of the WWTP"
+title: "The $3.165M Bond Application Shell Game"
+subtitle: "Why Grand Lakes MUD No. 2 Is Being Billed 100% of Lift Station No. 1 and 33.7% of the WWTP"
 preview: "In September and October 2026, Grand Lakes MUD No. 2’s board approved a $50,000 lump-sum contract with Pape-Dawson to prepare a TCEQ Bond Application Report for a $3,165,000 bond issuance. Attached to the contract is a Preliminary Summary of Costs—a single-page table that exposes how regional infrastructure costs are being arbitrarily dumped onto the MUD No. 2 taxpayers."
 prvimg: "/assets/imgs/hibiscus6.jpg"
 tags: [MUD2, MUD1, MUD4, bonds, lift station, Schwartz Page & Harding, Pape-Dawson]
