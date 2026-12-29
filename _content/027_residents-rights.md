@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 12: What Grand Lakes residents are entitled to expect"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 12: What Grand Lakes residents are entitled to expect"
 tags: [Grand Lakes, rights, law, transparency, accountability, conflict of interest]
 categories: [Governance, Oversight]
 preview: "Grand Lakes residents are not asking for special treatment. They have rights, and respecting those rights is obligatory; it is the law. We are asking for the same standards that any responsible organization should demand when managing hundreds of millions of dollars over decades."
