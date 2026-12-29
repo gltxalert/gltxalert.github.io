@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "🚨 Grand Lakes Civic Awareness & Family Education Guide<br> 
-        🧩 Part 2: The MUD / WCID Open Government & Accountability Crossword Puzzle"
+title: "🚨 Grand Lakes Civic Awareness & Family Education Guide"
+subtitle: "🧩 Part 2: The MUD / WCID Open Government & Accountability Crossword Puzzle"
 preview: "A Civic Awareness & Family Education Guide. This part introduces a Crossword Puzzle to help families and their children familiarize themselves with the principles of Open Government, Governance, Compliance, and Accountability. Track down the words hidden in the puzzle. Help crack the Community Accountability Code..."
 prvimg: "/assets/imgs/bg5.png"
 tags: [crossword, learning, school, fiduciary, transparency, accountability, local government, oversight, integrity, compliance, board, MUD]
