@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "The Mechanics of Depletion ~ Part IV: The Role of an Attorney Actively Working to Drain Grand Lakes Water District Funds"
+title: "The Mechanics of Depletion"
+subtitle: "Part IV: The Role of an Attorney Actively Working to Drain Grand Lakes Water District Funds"
 preview: "How a deeply conflicted MUD attorney plays the Grand Lakes water district boards off one another for 'just one more year,' with the unmistakable goal of systematically draining cash reserves ahead of the 2034–2035 City of Houston Strategic Partnership Agreement (SPA) and annexation window."
 prvimg: "/assets/imgs/nandina4.jpg"
 tags: [MUD1, MUD2, MUD4, security services, Schwartz Page & Harding, City of Houston, Strategic Partnership Agreement, annexation]
