@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "The Mechanics of Depletion ~ Part V: The 2035 End-Game—Why Debt-Free Grand Lakes MUDs Are Being Drained Ahead of Annexation"
+title: "The Mechanics of Depletion"
+subtitle: "Part V: The 2035 End-Game—Why Debt-Free Grand Lakes MUDs Are Being Drained Ahead of Annexation"
 preview: "This part of the series puts it all together. To understand why a network of private attorneys, operators, bookkeepers, auditors, financial advisors, engineers, tax collectors, and other consultants works so relentlessly to drain cash reserves from a public utility district, you have to look at the structural finish line every Municipal Utility District (MUD) was created to reach: paying off its debt, transferring its infrastructure, and dissolving."
 prvimg: "/assets/imgs/daffodil3.jpg"
 tags: [MUD1, MUD2, MUD4, Schwartz Page & Harding, City of Houston, Strategic Partnership Agreement, annexation, dissolution]
