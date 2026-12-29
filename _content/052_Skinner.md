@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Eight Attorney General Rulings Ignored: How Grand Lakes MUD No. 2 Legal Counsel Defies the Texas Public Information Act"
+title: "Eight Attorney General Rulings Ignored"
+subtitle: "How Grand Lakes MUD No. 2 Legal Counsel Defies the Texas Public Information Act"
 preview: "Schwartz, Page & Harding has administered the four Grand Lakes water districts (MUD4, MUD1, MUD2, and WCID) since 1986. The firm's attorneys managed to tightly control the districts via a wide range of unlawful acts and practices. This article presents a sample of their conscious and endless abuse of the principle of Open Government despite ten adverse Attorney General rulings."
 prvimg: "/assets/imgs/TXcap2.jpg"
 tags: [MUD2, Schwartz Page & Harding, Attorney General, Public Information Act]
