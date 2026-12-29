@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "The Mechanics of Depletion ~ Part II: The May 2025 Precinct 1 Dinner and a Public Information Act Dispute"
+title: "The Mechanics of Depletion"
+subtitle: "Part II: The May 2025 Precinct 1 Dinner and a Public Information Act Dispute"
 preview: "How do $1.1 million-a-year 'Additional Security (Sheriff and Constable)' contracts keep getting renewed across Grand Lakes MUD1, MUD2, and MUD4? A dinner, later claimed to be a campaign event. This is how the Grand Lakes MUDs and Fort Bend County Precinct 1 Commissioner managed to conceal all corresponding records!"
 prvimg: "/assets/imgs/tulip3.jpg"
 tags: [MUD1, MUD2, MUD4, Fort Bend County, Public Information Act, Attorney General, security services, Schwartz Page & Harding, open government, transparency]
