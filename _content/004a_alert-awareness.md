@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "🚨 Grand Lakes Civic Awareness & Family Education Guide<br> 
-        🧩 Part 1: This Word Cloud Is Not a Toy, It’s a Battleground for Our Future"
+title: "🚨 Grand Lakes Civic Awareness & Family Education Guide"
+subtitle: "🧩 Part 1: This Word Cloud Is Not a Toy, It’s a Battleground for Our Future"
 preview: "A community alert with actionable educational ideas. Awareness is our strongest shield. Let's start the conversation at the kitchen table today. Involve your children! They will learn a lot, and they have much to contribute..."
 prvimg: "/assets/imgs/wc.jpg"
 tags: [word cloud, education, children, kids, families, governance, research, board, service, learning]
