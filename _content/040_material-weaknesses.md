@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Material Weaknesses in the Grand Lakes MUD No. 2 2025 Audit: What the Auditor Actually Identified"
+title: "Material Weaknesses in the Grand Lakes MUD No. 2 2025 Audit"
+subtitle: "What the Auditor Actually Identified"
 category: [Finances]
 tags: [MUD2, audit, control, GAAP, GAAS, GASB, weaknesses, Forvis Mazars, board, Municipal Accounts & Consulting, Schwartz Page & Harding]
 preview: "An analysis of the auditor's findings in the FY2025 Grand Lakes MUD No. 2 audit. What is a material weakness? What are the material weaknesses auditor Forvis Mazars identified? What are their significance and implications?"
