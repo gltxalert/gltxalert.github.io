@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Bypassing the Low Bidder by $140,644: Inside the Ground Storage Tank No. 1 Contract and the October Pushback"
+title: "Bypassing the Low Bidder by $140,644"
+subtitle: "Inside the Ground Storage Tank No. 1 Contract and the October Pushback"
 preview: "Under Texas Water Code procurement rules, public construction contracts awarded via competitive sealed bids are intended to protect taxpayers by selecting the lowest responsible bidder. Yet in December 2025, Pape-Dawson recommended—and Grand Lakes MUD No. 4 later approved—a contractor whose total bid was $140,644 higher than the lowest bidder, with zero written justification."
 prvimg: "/assets/imgs/cheryyk1.jpg"
 tags: [MUD4, Pape-Dawson, procurement, change order, due diligence]
