@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "The Mechanics of Depletion ~ Part III: Negotiating Behind Closed Doors"
+title: "The Mechanics of Depletion"
+subtitle: "Part III: Negotiating Behind Closed Doors"
 preview: "Dinner, salad, pasta, fish, and wine. Grand Lakes MUD No. 2 claims the records are protected under attorney-client privilege and the rendition of professional legal services. The Fort Bend County Attorney's Office claims the records are beyond the Public Information Act's reach because the dinner was a campaign event. A rational, independent observer will rule something fishy is going on!"
 prvimg: "/assets/imgs/peach0.jpg"
 tags: [MUD1, MUD2, MUD4, Fort Bend County, Public Information Act, Open Meetings Act, Attorney General, security services, dinner, Schwartz Page & Harding, open government]
