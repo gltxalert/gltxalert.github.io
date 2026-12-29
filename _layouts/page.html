@@ -14,6 +14,9 @@ layout: base
 
 <div class="page__content" itemprop="text">
   <h3>{{ page.title }}</h3>
+    {% if page.subtitle %}
+      <h3 class="subtitle">{{ page.subtitle }}</h3>
+    {% endif %}
   <br />
   {{- content -}}
 </div>
