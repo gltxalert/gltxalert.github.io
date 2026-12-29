@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "🚨 Grand Lakes Civic Awareness & Family Education Guide<br> 
-        🧩 Part 3: Grow Your Younger Kids into Community Detectives!"
+title: "🚨 Grand Lakes Civic Awareness & Family Education Guide"
+subtitle: "🧩 Part 3: Grow Your Younger Kids into Community Detectives!"
 preview: "A Civic Awareness & Family Education Guide, this part helps families play the crossword puzzle with their younger kids. Water district leaders make big decisions about our water, taxes, infrastructure, finances, transparency, compliance, and more. By asking big questions surrounding such topics, we protect our neighborhood. Not paying attention comes with a high cost!"
 prvimg: "/assets/imgs/mmj.jpg"
 tags: [crossword, education, school, children, kids, families, learning, MUD]
