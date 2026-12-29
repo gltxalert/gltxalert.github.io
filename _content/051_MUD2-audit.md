@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "When Misrepresentation and a Signature Matter: Questions Surrounding the 2025 Grand Lakes MUD No. 2 Audit"
+title: "When Misrepresentation and a Signature Matter"
+subtitle: "Questions Surrounding the 2025 Grand Lakes MUD No. 2 Audit"
 preview: "We detail serious irregularities related to the Grand Lakes MUD No. 2 audit report for FY2025. Credible signs of signature forgery are seen when examining the MUD board president's signatures on an affidavit and a representation the MUD sent to auditor Forvis Mazars. The two signatures visibly differ from the MUD board president's signature on his campaign finance filing. The MUD has also misrepresented its irrefutable involvement in litigation."
 prvimg: "/assets/imgs/txt-speak.png"
 categories: [Finances, Governance, Legal]
