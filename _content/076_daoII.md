@@ -30,7 +30,7 @@ A Grand Jury "No Bill" is **not** a trial verdict and **not** an acquittal. Gran
 ### 🛡️ What Next
 Our observations are based on comparing McClusky's and Henry's signatures on their [Texas Ethics Commission](https://www.ethics.texas.gov/) Campaign Finance Filings (we assume those are true, genuine, baseline signatures) to their signatures as appearing on MUD official documents (board monthly meeting minutes, orders, resolutions, investment policies, insurance policies, audit documents, etc.).
 
-📌 Because the violations were committed in Houston (Harris County), we are of the firm belief that it is a Harris County Grand Jury that should have looked into the matter. We are pursuing this matter accordingly. ⚖️
+💡 Because the violations were committed in Houston (Harris County), we are of the firm belief that it is a Harris County Grand Jury that should have looked into the matter. We are pursuing this matter accordingly. ⚖️
 
 We believe the Fort Bend County Grand Jury declined to indict based on lack of jurisdiction. As such, immediately after we received the [Fort Bend County District Attorney’s Office](https://www.fortbendcountytx.gov/government/departments/district-attorney) [letter](/assets/docs/FBCDAO-ltr.pdf), we filed a criminal complaint with the [Harris County District Attorney’s Office](https://dao.harriscountytx.gov/). We have properly documented the violations and are confident that the Texas Penal Law has been violated. A criminal investigation should determine what was actually done and who did it.
 
