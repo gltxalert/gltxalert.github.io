@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Know Your Rights Guide: How to Request Public Records Under the Texas Public Information Act (PIA)"
+title: "Know Your Rights Guide"
+subtitle: "How to Request Public Records Under the Texas Public Information Act (PIA)"
 preview: "Know Your Rights Guide: How to request public records under the Texas Public Information Act (PIA)."
 prvimg: "/assets/imgs/txt-rights.png"
 categories: [Guides, Compliance]
