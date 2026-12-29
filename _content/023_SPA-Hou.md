@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 8: The Strategic Partnership Agreement gives the City of Houston a role"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 8: The Strategic Partnership Agreement gives the City of Houston a role"
 tags: [Grand Lakes, Katy, accountability, Strategic Partnership Agreement, City of Houston, sales tax, audit, annexation, consolidation, restructuring, Schwartz Page & Harding]
 categories: [Governance, Legal]
 preview: "The three Grand Lakes MUDs have Strategic Partnership Agreements with the City of Houston. Given the remarkable manner in which the Schwartz, Page & Harding attorneys have administered the four Grand Lakes water districts for years, a thorough City audit is warranted. Because the governmental entities receive public sales-tax revenue, an independent examination of whether those revenues have been used properly is entirely consistent with the principle of public accountability."
