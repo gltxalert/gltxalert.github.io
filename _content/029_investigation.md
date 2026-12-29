@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 14: Justice is a right, not a favor"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 14: Justice is a right, not a favor"
 tags: [Grand Lakes, investigation, accountability, justice]
 categories: [Governance, Oversight]
 preview: "The Grand Lakes community has been going through much, for too long. The irregularities are serious, persistent, and involve violations of Texas open-government requirements, public-record requirements, governmental-record provisions, financial controls, contractual authority, election procedures, and other laws. Some matters may ultimately prove to be negligence, misunderstandings, administrative errors, mismanagement, misconduct, or intentional and coordinated wrongdoing. That is precisely why an independent investigation is necessary."
