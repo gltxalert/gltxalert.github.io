@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Public Trust and Private Gain: The Structural Failures of Grand Lakes MUD No. 2"
+title: "Public Trust and Private Gain"
+subtitle: "The Structural Failures of Grand Lakes MUD No. 2"
 categories: [Governance, Finances]
 tags: [MUD2, transparency, accountability, conflict of interest, Schwartz Page & Harding, board]
 preview: "An in-depth look into the conflict of interest involving Gregory Jay Henry—Grand Lakes MUD No. 2 board member and owner of property management firm KPM Management, a Community Property Manager assignment, a $4.8M annual budget, and a MUD board special meeting arranged specifically to facilitate Henry's private business."
