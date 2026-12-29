@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 7: Four water districts serving a 1,390-acre community"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 7: Four water districts serving a 1,390-acre community"
 tags: [Grand Lakes, Katy, Texas, consolidation, Water Code, contracts, bonds]
 categories: [Governance, Legal]
 preview: "Grand Lakes occupies a relatively small geographic area (1,390 acres or 2.17 sq. miles), yet the community is divided among four separate governmental districts. Consolidation would not automatically solve every problem. But it is reasonable to ask whether four separate administrative structures are necessary for a single established community over a very small area, or whether they create duplicated governance and associated costs, services, and contracts."
