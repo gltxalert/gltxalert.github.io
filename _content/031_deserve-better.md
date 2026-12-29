@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 16: Grand Lakes deserves better"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 16: Grand Lakes deserves better"
 tags: [Grand Lakes, Katy, Texas, transparency, accountability, justice, board, consultant]
 categories: [Governance, Oversight]
 preview: "The Grand Lakes community is not asking for anything extraordinary; we are asking for something fundamental: Government must answer to the people. And when public money, public records, public infrastructure, and public trust are involved, no board, attorney, consultant, contractor, or other private interest is above the law. Grand Lakes deserves justice."
