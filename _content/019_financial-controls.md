@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 4: Financial controls deserve independent examination"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 4: Financial controls deserve independent examination"
 tags: [Grand Lakes, Katy, Texas, board, director, consultant, audit, minutes, Forvis Mazars, Schwartz Page & Harding, fiduciary, outsourcing, MUD2]
 categories: [Governance, Finances]
 preview: "Relying blindly on outside vendors without robust, independent verification is frightening. We detail serious irregularities related to the Grand Lakes MUD No. 2 audit report for FY2025. Credible signs of signature forgery can be seen. And by rubber-stamping financial disclosures and legal representations that contain verifiable falsehoods, the board did not merely slip into a passive oversight role—they effectively handed the keys of the district over to the very consultants they were elected to supervise."
