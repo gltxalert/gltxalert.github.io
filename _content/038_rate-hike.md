@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "The Secretive Meeting: How Grand Lakes MUD No. 2 Engineered a 100% to 350% Water Rate Hike"
+title: "The Secretive Meeting"
+subtitle: "How Grand Lakes MUD No. 2 Engineered a 100% to 350% Water Rate Hike"
 preview: "Leaked internal emails expose an unminuted, non-public December 2023 meeting where MUD board members and consultants prefabricated a massive utility rate spike—all while sitting on $9 million in cash reserves."
 prvimg: "/assets/imgs/chestnut2.jpg"
 tags: [MUD2, Schwartz Page & Harding, secretive, meeting, rate, Open Meetings Act]
