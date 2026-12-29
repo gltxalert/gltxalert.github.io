@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "The Mechanics of Depletion ~ Part I: Scrutinizing $3.16M in 'Additional Security' Spending Across Grand Lakes"
+title: "The Mechanics of Depletion"
+subtitle: "Part I: Scrutinizing $3.16M in 'Additional Security' Spending Across Grand Lakes"
 preview: "Grand Lakes residents already pay for standard Sheriff, Constable, and Police protection through our annual taxes paid to Fort Bend County and Katy ISD. Yet between FY2023 and FY2025, the three Grand Lakes MUDs spent $3,163,026 on additional security (Sheriff and Constable) contracts. The circumstances warrant a serious investigation."
 prvimg: "/assets/imgs/winterberry3.jpg"
 categories: [Finances]
