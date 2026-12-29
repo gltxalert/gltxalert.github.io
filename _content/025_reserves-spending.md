@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 10: Reserves, spending, and the pressure for new debt"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 10: Reserves, spending, and the pressure for new debt"
 tags: [Grand Lakes, Katy, Texas, MUD2, MUD1, MUD4, WCID, board, spending, reserves, revenue, tax, bonds, contracts, budget, Schwartz Page & Harding, Pape-Dawson]
 categories: [Governance, Finances]
 preview: "Financial data for the Grand Lakes water districts raises serious concerns about the relationship between spending, reserves, and proposed borrowing. A budget deficit does not automatically establish the necessity of new revenue or debt. The district's board has to demonstrate that it has controlled cost, terminated all unnecessary contracts, and left no stone unturned. Only then can residents make an informed decision about whether additional revenue is genuinely necessary."
