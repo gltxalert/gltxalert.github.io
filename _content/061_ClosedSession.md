@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Behind Closed Doors at Schwartz, Page & Harding: How Grand Lakes MUD No. 2 Abused Section 551.071"
+title: "Behind Closed Doors at Schwartz, Page & Harding"
+subtitle: "How Grand Lakes MUD No. 2 Abused Section 551.071"
 preview: "On October 19, 2026, at the Houston office of Schwartz, Page & Harding, MUD board, attorneys, and bookkeeper entered a 25-minute closed session to coordinate in the aftermath of Investigation No. 26-10-01T initiated by the Texas State Board of Public Accountancy on October 2, 2026, against the bookkeeper."
 prvimg: "/assets/imgs/magnolia7.jpg"
 tags: [MUD2, Schwartz Page & Harding, Municipal Accounts & Consulting, TSBPA, closed session, open government]
