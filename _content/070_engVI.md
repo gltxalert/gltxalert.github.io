@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Sealed & Stamped: Examining Pape-Dawson’s Billing Practices, Change Orders, and Texas Engineering Ethics"
+title: "Sealed & Stamped"
+subtitle: "Examining Pape-Dawson’s Billing Practices, Change Orders, and Texas Engineering Ethics"
 preview: "A review of 2025–2026 engineering proposals, minutes, and reports provided to the Grand Lakes water districts by engineering firm Pape-Dawson and its staff reveal multiple red flags that warrant regulatory and forensic review."
 prvimg: "/assets/imgs/hbird1.jpg"
 tags: [MUD2, MUD1, MUD4, WCID, Pape-Dawson, TBPELS, ethics, bonds]
