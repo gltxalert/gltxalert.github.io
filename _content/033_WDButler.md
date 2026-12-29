@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "The Insider Depository: Conflict of Interest and Inflated Balances at Grand Lakes MUD No. 2"
+title: "The Insider Depository"
+subtitle: "Conflict of Interest and Inflated Balances at Grand Lakes MUD No. 2"
 date: 2026-10-30
 categories: [Governance, Compliance, Finances]
 tags: [MUD2, transparency, Central Bank, bookkeeper, Municipal Accounts & Consulting]
