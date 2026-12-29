@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 15: What should happen now?"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 15: What should happen now?"
 tags: [Grand Lakes, transparency, investigation, board, consultant, Public Information Act, contracts, consolidation, audit, City of Houston]
 categories: [Governance, Oversight]
 preview: "The Grand Lakes water district mismanagement warrants a thorough, multi-year investigation by state authorities: The Texas Commission on Environmental Quality, Texas Attorney General, Secretary of State, Fort Bend County District Attorney's Office, Harris County District Attorney's Office, Houston Police Department, Texas Department of Public Safety, FBI Houston, and other competent law-enforcement authorities and governmental bodies."
