@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Signing Away Loyalty: Inside the Uncapped 2027 Consolidation Agreement and MUD Fiduciary Duty Waiver"
-preview: "In November 2026, the boards of the three Grand Lakes MUDs (MUD No. 1, MUD No. 2, and MUD No. 4) signed an Interlocal Agreement for Sharing Pre-Consolidation Costs and Conflict of Interest waivers, all prepared by a deeply conflicted attorney, Christopher Todd Skinner of Schwartz, Page & Harding. The Agreement and the Waivers raise serious concerns, create major risks, and reflect a recurring issue that has imposed substantial costs on the Grand Lakes community."
+preview: "In November 2026, the boards of the three Grand Lakes MUDs (MUD No. 1, MUD No. 2, and MUD No. 4) signed an Interlocal Agreement for Sharing Pre-Consolidation Costs and Conflict of Interest Waivers, all prepared by a deeply conflicted attorney, Christopher Todd Skinner of Schwartz, Page & Harding. The Agreement and the Waivers raise serious concerns, create major risks, and reflect a recurring issue that has imposed substantial costs on the Grand Lakes community."
 prvimg: "/assets/imgs/amelanchier3.jpg"
 tags: [MUD1, MUD2, MUD4, Schwartz Page & Harding, consolidation, conflict of interest, Water Code]
 categories: [Finances, Legal, Governance]
