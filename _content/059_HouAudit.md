@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Exercising Section 5.06: Why the City of Houston Must Immediately Audit Grand Lakes MUDs 1, 2, and 4"
+title: "Exercising Section 5.06"
+subtitle: "Why the City of Houston Must Immediately Audit Grand Lakes MUDs 1, 2, and 4"
 preview: "That the Grand Lakes water district cash reserves are being burned at an alarming pace, the City of Houston has both the contractual right and the public duty to step in with an immediate forensic audit across Grand Lakes MUD No. 2, MUD No. 1, and MUD No. 4."
 prvimg: "/assets/imgs/dewberry.jpg"
 tags: [MUD1, MUD2, MUD4, Schwartz Page & Harding, City of Houston, Strategic Partnership Agreement, The Home Depot, audit]
