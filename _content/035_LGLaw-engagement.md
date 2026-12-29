@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Altered Records and Forged Signatures: The Paper Trail of an Invalid Rate Order"
+title: "Altered Records and Forged Signatures"
+subtitle: "The Paper Trail of an Invalid Rate Order"
 preview: "An investigation into Grand Lakes MUD No. 2 records reveals a retroactively altered effective date changed without board votes, alongside serious signature irregularities on crucial legal engagement letters. The incident is not coincidental and supplements elaborate and persistent forgery and tampering with governmental records by Schwartz, Page & Harding staff. A thorough investigation is warranted and urgent."
 prvimg: "/assets/imgs/fig.jpg"
 tags: [Grand Lakes, MUD2, records, tampering, signature, forgery, Schwartz Page & Harding, Penal Code]
