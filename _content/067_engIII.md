@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "Sealed With a $10 Million Math Error: Inside Grand Lakes MUD No. 2’s $27.93M Bond Authorization Report"
+title: "Sealed With a $10 Million Math Error"
+subtitle: "Inside Grand Lakes MUD No. 2’s $27.93M Bond Authorization Report"
 preview: "Severe mathematical errors, millions of dollars in unnecessary repairs, and enormous, compounding markups. We review the February 2, 2026 Grand Lakes MUD No. 2 Bond Authorization Report signed and sealed by Pape-Dawson senior project manager Jennifer R. Mays (P.E. license #107539)."
 prvimg: "/assets/imgs/myrtlew2.jpg"
 tags: [MUD2, MUD1, MUD4, tax burden, bonds, Capital Improvement Plan]
