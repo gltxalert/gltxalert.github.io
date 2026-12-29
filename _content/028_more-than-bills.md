@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts<br>
-        Part 13: This is about more than water bills"
+title: "Grand Lakes: A Community Asking Who Is Accountable for Its Water Districts"
+subtitle: "Part 13: This is about more than water bills"
 tags: [Grand Lakes, board, consultant, entrenchment, accountability, liability, democracy]
 categories: [Governance, Compliance, Oversight, Finances]
 preview: "Serving the Grand Lakes water districts are a number of consultants who have rendered their services since 1986 when Grand Lakes was known as Via Ranch. The long-standing tenure of said consultants has resulted in severe institutional entrenchment and questionable operational practices. The result could not be more grave—creating an adversarial posture toward necessary oversight and board governance, exposing the district to significant legal liability, and failing to protect the public interest of the water districts."
