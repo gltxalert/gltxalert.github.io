@@ -8,7 +8,7 @@ image: "/assets/imgs/GLsite.jpg"
 # Analytics Tracking Configuration
 # Leave a field blank if you do not want to track data for that service
 ganalytics_id:                # "G-XXXXXXXXXX"
-msclarity_id: "yoorkwmh0j"    # "xxxxxxxxxx"
+msclarity_id: "100yfvxei9m"    # "xxxxxxxxxx"
 
 # --- Twitter Specific Cards ---
 twitter:
