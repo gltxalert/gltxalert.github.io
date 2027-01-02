@@ -938,3 +938,14 @@ p .katex {
     -webkit-overflow-scrolling: touch;
   }
 }
+
+.sxs {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px 0;
+  figure {flex: 1 1 300px;  margin: 0;  text-align: center;
+    img {width: 100%; height: auto; border-radius: 4px;}
+    figcaption {font-size: 0.9em; color: #666; margin-top: 5px;}}
+}
